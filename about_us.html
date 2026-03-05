@@ -4,39 +4,183 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us</title>
+    <link rel="stylesheet" href="stylesheets/bootstrap.min.css"/>
+    <link rel="stylesheet" href="stylesheets/site.css"/>
+    
 </head>
 <body>
-    <a href="index.html">Home</a>
-    <a href="about_us.html">About us</a>
-    <a href="Contact_us.html">Contact Us</a>
+    <div id="header">
+        <div id="banner" class="bg-secondary text-white text-center">
+            <p>Random websie notification</p>
+        </div>
+    </div>
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Crocodilre Preservation</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link " aria-current="page" href="Inde">Home</a>
+        <a class="nav-link" href="about_us.html">About Us</a>
+        <a class="nav-link" href="Contact_us.html">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</nav>
+    </div>
+
+    <div id="main" class="container">
     
-    <h1 style="color: navy;">About Us</h1>
+    <main>
+        <h1>About Us</h1>
     <hr/>
 
-    <h2>Crocodile Preservation center</h2>
-    <img src="images/saltwater-crocodile.jpg" alt="saltwater-crocodile" height="320" width="540"/>
+    <article>
+<h2>Crocodile Preservation center</h2>
+    <img class="img" src="images/saltwater-crocodile.jpg" alt="saltwater-crocodile" height="320" width="540"/>
     <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
         Consectetur dolor quae reprehenderit eaque deleniti soluta 
         minima repellendus totam, cupiditate excepturi explicabo pariatur 
         possimus consequatur at voluptas. Quis reiciendis quibusdam iusto!</p>
        
-        <h2>Daily Tasks</h2>
-        <ul>
-            <li>We patrol preservation grounds</li>
-            <li>We preserve</li>
-            <li>We protect</li>
-            <li>We rescue</li>
-        </ul>
+    </article>
+    
+    <article>
+        
+ <h2>Daily Tasks</h2>
+ <div class="row">
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+  <img src="..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">>We patrol</h5>
+    <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolore numquam perspiciatis, 
+        nostrum repellat itaque quis iure ipsum vero</p>
+    <a href="Contact_us.html" class="btn btn-primary"> Go Patrols</a>
+  </div>
+</div>
+    </div>
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+  <img src="..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">We preserve</h5>
+    <p class="card-text">lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolore numquam perspiciatis, 
+        nostrum repellat itaque quis iure ipsum vero</p>
+    <a href="Contact_us.html" class="btn btn-primary">Go Preserve</a>
+  </div>
+</div>
+    </div>
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+  <img src="..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">We protect</h5>
+    <p class="card-text">lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolore numquam perspiciatis, 
+        nostrum repellat itaque quis iure ipsum vero</p>
+    <a href="Contact_us.html" class="btn btn-primary">Go Protect</a>
+  </div>
+</div>
+    </div>
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+  <img src="..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">We rescue</h5>
+    <p class="card-text">lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolore numquam perspiciatis, 
+        nostrum repellat itaque quis iure ipsum vero</p>
+    <a href="Contact_us.html" class="btn btn-primary">Go Rescue</a>
+  </div>
+</div>
+    </div>
+ </div>
+        
+    </article>
+       
+    <article>
 
-        <h2>How can you Join</h2>
-        <ol>
-            <li>Call our recruitment center</li>
-            <li>Send your resune</li>
-            <li>Attend Interview</li>
-            <li>Complete traning</li>
-        </ol>
-        <li>
-            <a href="Contact_us.html">Contact center office</a>
+<h3>How can you Join</h3>
+<div class="accordion" id="HowToJaon accordion">
+  <div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+      Call our recruitment center
+      </button>
+    </h3>
+    <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+      <div class="accordion-body">
+   Lorem ipsum dolor sit amet consectetur, adipisicing elit. Necessitatibus iste fuga sed accusantiu.
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+      Send your resume
+      </button>
+    </h3>
+    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div><div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+      Attend Interview
+      </button>
+    </h3>
+    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div><div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+     Complete traning
+      </button>
+    </h3>
+    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h3 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+      Contact center office
+    </h3>
+    <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+
+        <a href="Contact_us.html" class="btn btn-outline secondary">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</div>
+        
+            <a href="Contact_us.html"></a>
         </li>
+    </article>    
+    </main>
+    
+    <footer>
+        <br/> <br/>
+            <a href="https:/www.samsung.com"target="blank" >Samsung</a>
+            <br/><br/>
+            <a href="https:/www.amazon.com" target="blank">Amazon</a>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.0.0/dist/jquery.min.js
+    <script src="Scripts/jquery.min.js"></script>
+    <script src="Scripts/bootstrap.min.js"></script>
+    <script src="Scripts/site.js"></script>
+     <script>
+"></script>
+
 </body>
 </html>
